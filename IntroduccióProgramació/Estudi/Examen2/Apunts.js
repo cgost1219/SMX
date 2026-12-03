@@ -20,7 +20,7 @@ do {
 
 //FOR
 for  (Començament; fer durant...; passa) {
-    codi
+    codi;
 }
     //EXEMPLE:
     for  (let i = 0; i < 3; i++) {
