@@ -16,8 +16,8 @@ while (true) {
     mitjana = total / suma;
     i++
 }
-if (n >= 0) {
+
+
     console.log(`Nombre de notes: ${suma}`);
     console.log(`Suma total: ${total}`);
     console.log(`Mitjana: ${mitjana}`);
-}

@@ -1,18 +1,19 @@
 const prompt = require('prompt-sync')();
 const CONTRA = "LLEVANT";
-const INT = 5;
+let i = 5;
+let int;
 
-for (let i = 0; i < INT; i++) {
-  let resta = INT - i;
-  while (true) {
+  while (i >= 0) {
+    int = prompt("Escriu la contrasenya: ");
     console.log(`Queden ${i} intents`);
-    int = Number(prompt("Escriu la contrasenya: "));
     if (int === CONTRA) {
+      console.log("Accés autoritzat!");
       break; 
-    } else if (i > 5) {
+    } else if (i === 0) {
       console.log(`Acces bloquejat`);
+    } else {
+      console.log("Contrasenya incorrecte");
     }
-    console.log("Contrasenya incorrecte");
+    i--;
   }
-  console.log("Accés autoritzat!");
-}
+
