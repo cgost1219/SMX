@@ -1,8 +1,9 @@
 const prompt = require('prompt-sync')();
-const CONTRA = "SMX2026"
+const CONTRA = "SMX2026";
+let int;
 
 while (true) {
-  int = Number(prompt("Escriu la contrasenya: "));
+  int = prompt("Escriu la contrasenya: ");
   if (int === CONTRA) {
     break; 
   }
