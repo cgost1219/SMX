@@ -38,7 +38,7 @@ while (i <= mesures) {
                     break;
                 }
             } else if (ping > 0) {
-                console.log(`Mesura ${i}: ${ping}ms`);
+                console.log(`Mesura ${i}: ${barra}    ${ping}ms`);
                 perdut = 0;
                 rebut = rebut + 1;
                 if (ping < minim) { 
