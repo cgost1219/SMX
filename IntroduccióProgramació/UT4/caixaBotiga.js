@@ -2,7 +2,7 @@ const prompt = require('prompt-sync')();
 
 const EMPRESA = "NetLlevant";
 let articles = 0;
-let import = 0;
+let total = 0;
 let eleccio;
 let nomProducte;
 let preu;
@@ -10,6 +10,9 @@ let q = 0;
 let descompte= 0;
 let importdesc = 0;
 let lliurat = 0;
+let codi;
+let quantitat;
+let p = 0;
 
 do {
   console.log(`=== Caixa • ${EMPRESA} ===`);
@@ -18,7 +21,6 @@ do {
   console.log(`3. Buidar el tiquet`);
   console.log(`0. Cobrar i sortir`);
   eleccio = Number(prompt("Escull una opció: "));
-} while (eleccio != 0);
 
 switch (eleccio) {
     case 0:
@@ -26,19 +28,19 @@ switch (eleccio) {
           console.log("No hi ha cap producte al tiquet.");
           console.log("Fins aviat!");
         } else {
-          if (import >= 100);{
-            importdesc = import - 10;
+          if (total >= 100) {
+            importdesc = total - 10;
             descompte = 10;
-          } else if (import >= 50); {
-            importdesc = import - 5;
+          } else if (total >= 50) {
+            importdesc = total - 5;
             descompte = 5;
           } else {
-            importdesc = import;
+            importdesc = total;
             descompte = 0;
           }
-          console.log(--- COBRAMENT ---);
+          console.log("--- COBRAMENT ---");
           console.log(`Articles: ${articles}`);
-          console.log(`Import: ${import}`);
+          console.log(`Import: ${total}`);
           console.log(`Descompte: ${descompte}`);
           console.log(`TOTAL A PAGAR: ${importdesc}`);
           do {
@@ -55,7 +57,16 @@ switch (eleccio) {
         break;
     case 1:
         console.log("--- CATÀLEG ---");
-        for (let i = 1; i < 5; i++) {
+        q = 0;
+        while (q === 0) {
+            codi = Number(prompt("Codi del producte"));
+            if (codi < 1 || codi > 5) {
+                console.log("Codi no vàlid");
+            } else {
+                q = 1;
+            }
+        }
+        for (let i = 1; i <= 5; i++) {
             switch (i) {
                 case 1:
                     nomProducte = "Ratolí";
@@ -80,35 +91,28 @@ switch (eleccio) {
             }
             console.log(`${i}. ${nomProducte} • ${preu}€`);
         }
-        while (q === 0) {
-            let codi = Number(prompt("Codi del producte"));
-            if (codi < 1 || codi > 5) {
-                q = 0;
-                console.log("Codi no vàlid");
-            } else {
-                q = 1;
-            }
-        }
-        while (q === 0) {
-            let quantitat = Number(prompt("Quantitat: "));
-            if (codi < 1) {
-                q = 0;
+        while (p === 0) {
+            quantitat = Number(prompt("Quantitat: "));
+            if (quantitat < 1) {
+                p = 0;
                 console.log("La qualitat ha de ser 1 o més");
             } else {
-                q = 1;
+                p = 1;
             }
         }
         articles = articles + quantitat;
-        import = import + preu;
+        total = total + preu;
         console.log(`Afegit: ${quantitat} x ${nomProducte} = ${quantitat * preu}€`);
         break;
     case 2:
-        console.log(`Tiquet: ${articles} articles • ${import} €`);
+        console.log(`Tiquet: ${articles} articles • ${total} €`);
         break;
     case 3:
         articles = 0;
-        import = 0;
+        total = 0;
         break;
     default:
         console.log("Opció no valida");
 } 
+} while (eleccio != 0);
+  
