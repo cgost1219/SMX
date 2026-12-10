@@ -29,14 +29,17 @@ while (i <= mesures) {
         if (ping < 0) {
             console.log("El ping no pot ser negatiu.");
         } else {
+            barra = "";
+            for (let l = 0; l < ping / 10; l++) {
+                barra = barra + "#";
+            }
             if (ping === 0) {
                 console.log(`Mesura ${i}: PERDUT`);
                 perdut = perdut + 1;
                 perdutTotal = perdutTotal + 1;
                 resultat = resultat + 1;
-                if (perdut === 3) {
+            if (perdut === 3) {
                     break;
-                }
             } else if (ping > 0) {
                 console.log(`Mesura ${i}: ${barra}    ${ping}ms`);
                 perdut = 0;
