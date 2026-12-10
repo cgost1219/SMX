@@ -7,6 +7,9 @@ let eleccio;
 let nomProducte;
 let preu;
 let q = 0;
+let descompte= 0;
+let importdesc = 0;
+let lliurat = 0;
 
 do {
   console.log(`=== Caixa • ${EMPRESA} ===`);
@@ -19,7 +22,37 @@ do {
 
 switch (eleccio) {
     case 0:
-        .
+        if (articles <= 0) {
+          console.log("No hi ha cap producte al tiquet.");
+          console.log("Fins aviat!");
+        } else {
+          if (import >= 100);{
+            importdesc = import - 10;
+            descompte = 10;
+          } else if (import >= 50); {
+            importdesc = import - 5;
+            descompte = 5;
+          } else {
+            importdesc = import;
+            descompte = 0;
+          }
+          console.log(--- COBRAMENT ---);
+          console.log(`Articles: ${articles}`);
+          console.log(`Import: ${import}`);
+          console.log(`Descompte: ${descompte}`);
+          console.log(`TOTAL A PAGAR: ${importdesc}`);
+          do {
+            lliurat = Number(prompt("Import lliurat pel client: "));
+            if (lliurat < importdesc) {
+              console.log("Import insuficient");
+              console.log(`Falten: ${importdesc - lliurat} €`);
+            } else {
+              console.log(`Canvi: ${lliurat - importdesc} €`);
+            }
+          } while (lliurat < importdesc)
+          console.log(`Gràcies per la teva compra!`);
+        }
+        break;
     case 1:
         console.log("--- CATÀLEG ---");
         for (let i = 1; i < 5; i++) {
