@@ -104,3 +104,59 @@ th, td {
 th {
   background-color: #EEF3F7;
 }
+
+/* Formularis (afegit a la sessió de formularis) */
+form {
+  margin: 12px 0 20px;
+}
+
+fieldset {
+  border: 1px solid #D5DEE8;
+  border-radius: 8px;
+  padding: 8px 16px 16px;
+  margin: 0 0 16px;
+}
+
+legend {
+  font-weight: bold;
+  color: #1F6F8B;
+  padding: 0 6px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 4px;
+}
+
+input, select, textarea {
+  font: inherit;
+  padding: 6px 10px;
+  border: 1px solid #B8C4D2;
+  border-radius: 6px;
+  max-width: 100%;
+}
+
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+  display: inline;
+  margin: 0 12px 0 4px;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  font: inherit;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #C45C26;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #15233B;
+}
