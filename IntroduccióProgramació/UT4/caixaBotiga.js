@@ -57,17 +57,8 @@ switch (eleccio) {
         break;
     case 1:
         console.log("--- CATÀLEG ---");
-        q = 0;
-        while (q === 0) {
-            codi = Number(prompt("Codi del producte"));
-            if (codi < 1 || codi > 5) {
-                console.log("Codi no vàlid");
-            } else {
-                q = 1;
-            }
-        }
         for (let i = 1; i <= 5; i++) {
-            switch (i) {
+           switch (i) {
                 case 1:
                     nomProducte = "Ratolí";
                     preu = 15;
@@ -88,9 +79,20 @@ switch (eleccio) {
                     nomProducte = "Memòria USB";
                     preu = 12;
                     break;
-            }
-            console.log(`${i}. ${nomProducte} • ${preu}€`);
+           }
+        console.log(`${i}. ${nomProducte} • ${preu}€`);
         }
+        q = 0;
+
+        while (q === 0) {
+            codi = Number(prompt("Codi del producte"));
+            if (codi < 1 || codi > 5) {
+                console.log("Codi no vàlid");
+            } else {
+                q = 1;
+            }
+        }
+
         while (p === 0) {
             quantitat = Number(prompt("Quantitat: "));
             if (quantitat < 1) {
