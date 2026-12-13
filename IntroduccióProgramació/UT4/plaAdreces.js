@@ -10,7 +10,7 @@ let aules;
 let equips;
 let nomAula;
 let primAdd;
-let totalEquips
+let totalEquips = 0;
 
 console.log("=== MONITOR DE CONNEXIÓ · NETLLEVANT ===");
 do {
@@ -40,20 +40,18 @@ switch (aules) {
                     
 }
 console.log(`--- AULA ${aules} · ${nomAula} ---`);
-console.log(`Impressora --> 192.168.${octet}.${primAdd}`);
 primAdd = aules * 50;
+console.log(`Impressora --> 192.168.${octet}.${primAdd}`);
+totalEquips = equips;
 for(let i = 1; i <= equips; i++) {
     console.log(`A1-PC${i} --> 192.168.${octet}.${primAdd + i}`);
 }
 
 
 console.log("distribució:");
-for(let i = 1; i <= equips; i++) {
-    console.log(`A1-PC${i} --> 192.168.${octet}.${primAdd + i}`);
-}
 
 
 console.log("--- RESUM ---");
 console.log(`Equips: ${totalEquips}`);
-console.log(`Adreces ocupades: ${}`);
-console.log(`Adreces lliures: ${}`);
+console.log(`Adreces ocupades: ${totalEquips + 2}`);
+console.log(`Adreces lliures: ${254 - (totalEquips + 2)}`);
