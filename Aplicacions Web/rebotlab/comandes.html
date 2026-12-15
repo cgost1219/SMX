@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRODUCTES - ReBotLab</title>
+    <link rel="stylesheet" href="estil.css">
+</head>
+
+<header>
+ <img src="img/logo.png" alt="Logotip de rebotlab">
+ <nav>
+ <a href="index.html">Inici</a>
+ <a href="productes.html">Productes</a>
+ <a href="contacte.html">Contacte</a>
+ <a href="comandes.html">Ho Vull!</a>
+ </nav>
+</header>
+<main>
+    <h1>Fer una comanda</h1>
+        <form method="post" action="https://httpbin.org/post">
+        <fieldset>
+        <legend>Configura el teu rebotlab</legend>
+        <p>
+            <label for="color">COLOR</label>
+            <select id="color" name="color">
+                <option value="gris">NeoSand</option>
+                <option value="verd">Terra Cyrcuit</option>
+                <option value="blau">Data Blue</option>
+                <option value="transparent">Pure Core</option>
+            </select>
+        </p>
+        <p>
+            <label for="capacitat">CAPACITAT</label>
+            <select id="capacitat" name="capacitat">
+                <option value="500">500GB</option>
+                <option value="1">1T</option>
+                <option value="2">2T</option>
+                <option value="3">3T</option>
+            </select>
+        </p>
+        <p>Quina litofania vols?</p>
+        <p>
+            <input type="radio" id="litofania"
+                name="litofania" value="litofania" >
+            <label for="fulla">Fulla</label>
+
+            <input type="radio" id="litofania"
+                name="litofania" value="litofania" >
+            <label for="musica">Música</label>
+
+            <input type="radio" id="litofania"
+                name="litofania" value="litofania" >
+            <label for="ona">Ona</label>
+
+            <input type="radio" id="litofania"
+                name="litofania" value="litofania" checked>
+            <label for="llis">Llis</label>
+        </p>
+        <p>
+            <label for="quantitat">Quantitat</label>
+            <input type="number" min="1" max="5" id="quantitat" name="quantitat">
+        </p>
+        </fieldset>
+        <fieldset>
+        <legend>Les teves dades</legend>
+        <p>
+            <label for="nom">Nom i Llinatges</label>
+            <input type="text" id="nom" name="nom" minlength="3" required>
+        </p>
+        <p>
+            <label for="correu">Correu Electrònic</label>
+            <input type="email" id="correu" name="correu" required>
+        </p>
+        <p>
+            <label for="tel">Telèfon</label>
+            <input type="tel" id="tel" name="tel" pattern="[0-9]{9}" placeholder="971000000">
+        </p>
+        </fieldset>
+        <fieldset>
+        <legend>La comanda</legend>
+        <p>La recollida és a la botiga. Quan vols recollir-ho?</p>
+        <p>
+            <label for="dia">Dia</label>
+            <input type="Date" min="2027-1-7" id="dia" name="dia" required>
+        </p>
+        <p>
+            <label for="hora">Hora</label>
+            <input type="time" id="hora" name="hora">
+        </p>
+        <p>
+            <label for="Comentaris">Comentaris</label>
+            <textarea id="comentaris" name="comentaris"
+                rows="3" maxlength="300">Indica coses que hem de tenir en compte</textarea>
+        </p>
+        </fieldset>
+        <p>
+            <input type="checkbox" id="privacitat"
+                name="privacitat" value="si" required>
+            <label for="privacitat">Accepto la politica de privacitat</label>
+        </p>
+            <button type="submit">Enviar</button>
+        </p>
+        
+</form>
+</main>
+<footer>
+  <p>ReBotLab, Carrer ses Tapareres, 32</p>
+</footer>
+</html>
