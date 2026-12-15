@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="https://httpbin.org/get">
+        <input type="text" id="*" name="nom" value="Carme">
+        <input type="email" id="*" name="email">
+        <input type="tel" id="*" name="telefon">
+        <input type="date" id="*" name="data">
+        <input type="time" id="*" name="hora">
+        <input type="number" id="*" name="nombre">
+        <input type="password" id="*" name="contrassenya" placeholder="*****">
+
+      <fieldset>
+        <legend>NOUS TIPUS</legend>
+        <label for="servei">Servei</label>
+        <select id="servei" name="servei">
+            <option value="renda">Declaració de la renda</option>
+        </select>
+
+        <input type="radio" id="presenciañ">
+            name="modalitat" value.
+
+        <label for="comentaris"></label>
+        <textarea id="comentaris" name="comerntaris"
+            rows="3">Text pre-escrit</textarea>
+        
+        <button type="submit">Enviar</button>
+      </fieldset>  
+
+    </form>
+
+        <h1>Demanar cita</h1>
+    <form action="https://httpbin.org/get">
+        <p>
+            <label for="nom">Nom i Llinatges</label>
+            <input type="text" id="nom" name="nom" minlength="3" required>
+        </p>
+        <p>
+            <label for="correu">Correu Electrònic</label>
+            <input type="email" id="correu" name="correu">
+        </p>
+        <p>
+            <label for="tel">Telèfon</label>
+            <input type="tel" id="tel" name="tel">
+        </p>
+        <p>
+            <label for="dia">Dia</label>
+            <input type="Date" max="2026-12-22" id="dia" name="dia">
+        </p>
+        <p>
+            <label for="hora">Hora</label>
+            <input type="time" id="hora" name="hora">
+        </p>
+        <p>
+            <label for="pers">Persones</label>
+            <input type="number" min="1" max="200" id="pers" name="pers">
+        </p>
+        <p>
+            <label for="servei">Servei</label>
+            <select id="servei" name="servei">
+                <option value="renda">Declaració de la renda</option>
+                <option value="autonom">Alta d'autonom</option>
+                <option value="nomines">Nomines</option>
+            </select>
+        </p>
+        <p> Com vols la cita? </p>
+        <p>
+            <input type="radio" id="presencial"
+                name="modalitat" value="presencial" checked>
+            <label for="presencial">A l'oficina</label>
+
+            <input type="radio" id="telefonica"
+                name="modalitat" value="telefon">
+            <label for="telefonica">Per telèfon</label>
+        </p>
+        <p>
+            <label for="Comentaris">comentaris</label>
+            <textarea id="comentaris" name="comentaris"
+                rows="3" cols="60" minlength="2" minlength="20"></textarea>
+        </p>
+        <p>
+            <input type="checkbox" id="privacitat"
+                name="privacitat" value="si">
+            <label for="privacitat">Accepto la politica de privacitat</label>
+        </p>
+        <p>
+            <button type="submit">Enviar</button>
+        </p>
+
+    
+
+</body>
+</html>
