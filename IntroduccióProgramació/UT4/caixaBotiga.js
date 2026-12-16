@@ -92,18 +92,40 @@ switch (eleccio) {
                 q = 1;
             }
         }
-
+        switch (codi) {
+          case 1:
+            nomProducte = "Ratolí";
+            preu = 15;
+            break;
+          case 2:
+            nomProducte = "Teclat";
+            preu = 25;
+            break;
+          case 3:
+            nomProducte = "Auriculars";
+            preu = 40;
+            break;
+          case 4:
+            nomProducte = "Cable HDMI";
+            preu = 8;
+            break;
+          case 5:
+            nomProducte = "Memòria USB";
+            preu = 12;
+            break;
+        }
+        p = 0;
         while (p === 0) {
             quantitat = Number(prompt("Quantitat: "));
             if (quantitat < 1) {
                 p = 0;
-                console.log("La qualitat ha de ser 1 o més");
+                console.log("La quantitat ha de ser 1 o més");
             } else {
                 p = 1;
             }
         }
         articles = articles + quantitat;
-        total = total + preu;
+        total = total + (quantitat * preu);
         console.log(`Afegit: ${quantitat} x ${nomProducte} = ${quantitat * preu}€`);
         break;
     case 2:
