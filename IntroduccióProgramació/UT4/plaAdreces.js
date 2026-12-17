@@ -63,15 +63,11 @@ for (let aula = 1; aula <= aules; aula++) {
 
         fila += `[${numEquip}]`;
 
-<<<<<<< HEAD
+
         if (i % 5 === 0 || i === equips) {
             console.log(fila);
             fila = "";
-=======
-    if (i % 5 === 0 || i === equips) {
-        console.log(fila);
-        fila = "";
->>>>>>> 4e92c5734c8efd11a0c91a17ad3ae53aff54e4f5
+
         }
     }
 }
@@ -83,8 +79,5 @@ for (let aula = 1; aula <= aules; aula++) {
 console.log("--- RESUM ---");
 console.log(`Equips: ${totalEquips}`);
 console.log(`Adreces ocupades: ${totalEquips + aules + 1}`);
-<<<<<<< HEAD
 console.log(`Adreces lliures: ${254 - (totalEquips + aules + 1)}`);
-=======
-console.log(`Adreces lliures: ${254 - (totalEquips + aules + 1)}`);
->>>>>>> 4e92c5734c8efd11a0c91a17ad3ae53aff54e4f5
+
