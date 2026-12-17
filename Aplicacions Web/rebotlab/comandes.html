@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PRODUCTES - ReBotLab</title>
+    <title>COMANDA - ReBotLab</title>
     <link rel="stylesheet" href="estil.css">
 </head>
 
@@ -19,6 +19,7 @@
 <main>
     <h1>Fer una comanda</h1>
         <form method="post" action="https://httpbin.org/post">
+        
         <fieldset>
         <legend>Configura el teu rebotlab</legend>
         <p>
@@ -41,20 +42,20 @@
         </p>
         <p>Quina litofania vols?</p>
         <p>
-            <input type="radio" id="litofania"
-                name="litofania" value="litofania" >
+            <input type="radio" id="fulla"
+                name="litofania" value="fulla" >
             <label for="fulla">Fulla</label>
 
-            <input type="radio" id="litofania"
-                name="litofania" value="litofania" >
+            <input type="radio" id="musica"
+                name="litofania" value="musica" >
             <label for="musica">Música</label>
 
-            <input type="radio" id="litofania"
-                name="litofania" value="litofania" >
+            <input type="radio" id="ona"
+                name="litofania" value="ona" >
             <label for="ona">Ona</label>
 
-            <input type="radio" id="litofania"
-                name="litofania" value="litofania" checked>
+            <input type="radio" id="llis"
+                name="litofania" value="llis" checked>
             <label for="llis">Llis</label>
         </p>
         <p>
@@ -62,6 +63,7 @@
             <input type="number" min="1" max="5" id="quantitat" name="quantitat">
         </p>
         </fieldset>
+
         <fieldset>
         <legend>Les teves dades</legend>
         <p>
@@ -74,31 +76,34 @@
         </p>
         <p>
             <label for="tel">Telèfon</label>
-            <input type="tel" id="tel" name="tel" pattern="[0-9]{9}" placeholder="971000000">
+            <input type="tel" id="tel" name="tel" pattern="[0-9]{9}" placeholder="971000000" required>
         </p>
         </fieldset>
+
         <fieldset>
         <legend>La comanda</legend>
         <p>La recollida és a la botiga. Quan vols recollir-ho?</p>
         <p>
             <label for="dia">Dia</label>
-            <input type="Date" min="2027-1-7" id="dia" name="dia" required>
+            <input type="date" min="2027-01-07" id="dia" name="dia" required>
         </p>
         <p>
             <label for="hora">Hora</label>
             <input type="time" id="hora" name="hora">
         </p>
         <p>
-            <label for="Comentaris">Comentaris</label>
+            <label for="comentaris">Comentaris</label>
             <textarea id="comentaris" name="comentaris"
                 rows="3" maxlength="300">Indica coses que hem de tenir en compte</textarea>
         </p>
         </fieldset>
+
         <p>
             <input type="checkbox" id="privacitat"
                 name="privacitat" value="si" required>
             <label for="privacitat">Accepto la politica de privacitat</label>
         </p>
+        <p>
             <button type="submit">Enviar</button>
         </p>
         

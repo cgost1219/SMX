@@ -160,3 +160,46 @@ button {
 button:hover {
   background-color: #15233B;
 }
+
+/* Seccions, multimèdia i mapa (afegit a la sessió que tanca l'HTML) */
+article {
+  border: 1px solid #D5DEE8;
+  border-radius: 8px;
+  padding: 4px 16px 8px;
+  margin: 12px 0;
+}
+
+aside {
+  background-color: #EEF3F7;
+  border-left: 4px solid #C45C26;
+  border-radius: 0 8px 8px 0;
+  padding: 4px 16px;
+  margin: 16px 0;
+}
+
+figure {
+  margin: 16px 0;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #5A6577;
+  margin-top: 4px;
+}
+
+main img, video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+iframe {
+  width: 100%;
+  height: 320px;
+  border: 0;
+  border-radius: 8px;
+}
+
+audio {
+  width: 100%;
+}
