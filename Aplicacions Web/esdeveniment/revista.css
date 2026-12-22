@@ -1,0 +1,92 @@
+/* Full REVISTA: lletra de diari, columna central, articles a dues columnes.
+   Full d'estil donat per al lliurament "Un HTML, quatre webs". No s'ha de modificar.
+   S'enllaça al <head> amb una sola línia:
+     <link rel="stylesheet" href="estils/revista.css">
+   Només dona estil a etiquetes (header, nav, article, table...), sense classes.
+   Si l'HTML està ben marcat, la pàgina es veu bé; el que està mal marcat surt en vermell. */
+
+:root {
+  --fons: #FFFFFF; --text: #1B1B1B; --color1: #1F4E79; --color2: #B33A3A; --suau: #F3EFE6; --clar: #7FDBFF;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; line-height: 1.55; }
+h1, h2, h3 { overflow-wrap: break-word; }
+img, video { max-width: 100%; height: auto; display: block; }
+iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #E5E3DF; margin: 16px 0; }
+audio { display: block; width: 100%; margin: 12px 0; }
+figure { margin: 16px 0; }
+table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+th, td { padding: 8px 12px; text-align: left; vertical-align: top; }
+form { margin: 16px 0; }
+fieldset { margin: 0 0 18px; }
+label { display: block; margin: 10px 0 4px; font-weight: bold; }
+input, select, textarea { display: block; width: 100%; padding: 8px 10px; font: inherit; }
+input[type="radio"], input[type="checkbox"] { display: inline-block; width: auto; margin: 0 6px 0 0; }
+input[type="radio"] + label, input[type="checkbox"] + label { display: inline-block; margin: 6px 16px 6px 0; font-weight: normal; }
+textarea { min-height: 110px; }
+button { font: inherit; cursor: pointer; padding: 10px 22px; border: 0; }
+nav ul { list-style: none; margin: 0; padding: 0; }
+nav li { display: inline-block; }
+
+body { background: var(--fons, #FFFFFF); color: var(--text, #222222); font-family: Georgia, 'Times New Roman', serif; font-size: 18px; }
+header { max-width: 980px; margin: 0 auto; padding: 28px 24px 0; text-align: center; }
+header img { display: inline-block; height: 72px; width: auto; }
+header h1, header p { margin: 8px 0; }
+header h1 { font-size: 52px; letter-spacing: 1px; font-weight: normal; }
+nav { border-top: 1px solid var(--text, #222222); border-bottom: 4px double var(--text, #222222); margin-top: 16px; padding: 10px 0; }
+nav a { margin: 0 14px; color: var(--text, #222222); text-transform: uppercase; letter-spacing: 2px; font-size: 14px; text-decoration: none; font-family: Arial, sans-serif; }
+nav a:hover { color: var(--color2, #B33A3A); }
+main { max-width: 980px; margin: 0 auto; padding: 8px 24px 32px; }
+h1, h2, h3 { font-weight: normal; color: var(--text, #222222); }
+h1 { font-size: 44px; text-align: center; margin: 24px 0 8px; }
+h2 { font-size: 30px; border-bottom: 1px solid var(--text, #222222); padding-bottom: 4px; margin-top: 36px; }
+h2::after { content: ""; display: block; width: 60px; border-bottom: 4px solid var(--color2, #B33A3A); margin-top: 6px; }
+h3 { font-size: 23px; font-style: italic; color: var(--color1, #1F4E79); }
+main > section { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+main > section > :not(article):not(aside) { grid-column: 1 / -1; }
+article { border-top: 1px solid #CCCCCC; padding-top: 4px; }
+article p:first-of-type::first-letter { float: left; font-size: 3.2em; line-height: 0.9; padding: 4px 6px 0 0; color: var(--color2, #B33A3A); }
+aside { background: var(--suau, #F3EFE6); border-left: 4px solid var(--color2, #B33A3A); padding: 4px 18px; font-family: Arial, sans-serif; font-size: 15px; }
+figure img { width: 100%; }
+figcaption { font-size: 14px; font-style: italic; color: #666666; border-bottom: 1px solid #CCCCCC; padding: 6px 0; }
+a { color: var(--color1, #1F4E79); }
+blockquote { font-size: 24px; font-style: italic; border-left: 4px solid var(--color2, #B33A3A); margin: 16px 0; padding-left: 18px; }
+caption { caption-side: top; text-align: left; font-style: italic; padding: 6px 0; }
+thead th, table:not(:has(thead)) tr:first-child > th { border-bottom: 2px solid var(--text, #222222); font-family: Arial, sans-serif; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }
+table:has(thead) tbody th, table:not(:has(thead)) tr + tr > th { font-weight: normal; font-style: italic; }
+td, table:has(thead) tbody th, table:not(:has(thead)) tr + tr > th { border-bottom: 1px solid #CCCCCC; }
+fieldset { border: 1px solid var(--text, #222222); padding: 8px 20px 16px; }
+legend { font-size: 22px; font-style: italic; padding: 0 8px; }
+label { font-family: Arial, sans-serif; font-size: 14px; }
+input, select, textarea { border: 0; border-bottom: 1px solid var(--text, #222222); background: transparent; color: inherit; }
+button { background: var(--text, #222222); color: var(--fons, #FFFFFF); font-family: Arial, sans-serif; text-transform: uppercase; letter-spacing: 2px; }
+button:hover { background: var(--color2, #B33A3A); }
+footer { max-width: 980px; margin: 0 auto; padding: 16px 24px 32px; border-top: 4px double var(--text, #222222); text-align: center; font-size: 14px; }
+
+/* Revisió: el que no hauria de ser a la pàgina surt marcat en vermell.
+   div, atributs class i style, taula sense caption, figura sense figcaption,
+   imatge sense alt, iframe sense title, camp sense id o label sense for. */
+div, [class], [style], p:empty,
+table:not(:has(> caption)), figure:not(:has(> figcaption)),
+img:not([alt]), iframe:not([title]), label:not([for]),
+input:not([id]):not([type="submit"]):not([type="reset"]):not([type="hidden"]),
+select:not([id]), textarea:not([id]) {
+  outline: 3px dashed #D7263D !important;
+  outline-offset: 3px;
+}
+div::before {
+  content: "div: quina etiqueta amb significat hi aniria?";
+  display: block; font: bold 13px/1.4 Arial, sans-serif;
+  color: #FFFFFF; background: #D7263D; padding: 2px 8px; margin-bottom: 4px;
+}
+[style]:not(div)::after {
+  content: " (atribut style)";
+  font: bold 13px Arial, sans-serif; color: #D7263D;
+}
+
+@media (max-width: 700px) {
+  nav li { display: block; }
+  main section { grid-template-columns: 1fr !important; }
+  aside { float: none !important; width: auto !important; }
+}
