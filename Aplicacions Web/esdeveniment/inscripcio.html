@@ -20,12 +20,59 @@
     <main>
         <section>
             <h2>Inscriu-te per participar</h2>
-            <fieldset>
-                <legend>Dades personals</legend>
-                <label for="correu">Correu Electrònic</label>
-                <input type="email" id="correu" name="correu" required>
-            </fieldset>
-        </section>
+            <form method="post" action="https://httpbin.org/post">
+                <fieldset>
+                    <legend>Dades personals</legend>
+                    
+                    <label for="nom">Nom i Llinatges</label>
+                    <input type="text" id="nom" name="nom" required>
+                    
+                    <label for="correu">Correu Electrònic</label>
+                    <input type="email" id="correu" name="correu" required>
+                    
+                    <label for="tel">Telèfon</label>
+                    <input type="tel" id="tel" name="tel" pattern="[0-9]{9}">
+                </fieldset>
+                <fieldset>
+                    <legend>Inscripció a una activitat</legend>
+                    
+                    <label for="act">Activitat</label>
+                    <select id="act" name="act">
+                        <option value="instruments">Taller d'instruments</option>
+                        <option value="gimcana">Gimcana nadalenca</option>
+                        <option value="musicals">Activitats Musicals</option>
+                        <option value="cançó">Crea la teva cançó</option>
+                    </select>
+                    <p>
+                        Elegeix el torn de l'activitat:
+                        <input type="radio" id="primer"
+                            name="torn" value="primer" checked>
+                        <label for="primer">Primer</label>
+
+                        <input type="radio" id="segon"
+                            name="torn" value="segon">
+                        <label for="segon">Segon</label>
+
+                        <input type="radio" id="tercer"
+                            name="torn" value="tercer" checked>
+                        <label for="tercer">Tercer</label>
+                    </p>
+                    <label for="pers">Persones</label>
+                    <input type="number" min="1" max="6" id="pers" name="pers">
+
+                    <label for="Comentaris">comentaris</label>
+                    <textarea id="comentaris" name="comentaris"
+                        rows="3" cols="60" maxlength="300"></textarea>
+                </fieldset>
+            </form>
+            <section>
+                <h2>On Som</h2>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d49208.420091571876!2d3.16155529026238!3d39.570288426343126!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x129649a6449871cd%3A0xde82d034b3075dd3!2sManacor%2C%20Illes%20Balears!5e0!3m2!1sca!2ses!4v1797596521061!5m2!1sca!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" width="600" height="450"></iframe>
+                <ul>
+                    <li>Telèfon: 971 55 12 34</li>
+                    <li>Correu: <a href="mailto:info@NadalBeats.cat"> info@NadalBeats.cat </a></li>
+                </ul>
+            </section>
     </main>
     <footer>
         &copy; 2026 NadalBeats, festival de música, <a href="mailto:Contacte@NadalBeats.cat"> Contacte </a>
